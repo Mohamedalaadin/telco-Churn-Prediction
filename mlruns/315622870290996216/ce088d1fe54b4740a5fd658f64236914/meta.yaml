@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/ce088d1fe54b4740a5fd658f64236914/artifacts
+end_time: 1760214719932
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: ce088d1fe54b4740a5fd658f64236914
+run_name: CatBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760214718553
+status: 4
+tags: []
+user_id: Mohamed Alaadin

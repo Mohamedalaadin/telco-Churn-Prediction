@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/5afccc5cb3c54e898d369796617e1475/artifacts
+end_time: 1767006890494
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: 5afccc5cb3c54e898d369796617e1475
+run_name: LightGBM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767006874395
+status: 4
+tags: []
+user_id: Mohamed Alaadin

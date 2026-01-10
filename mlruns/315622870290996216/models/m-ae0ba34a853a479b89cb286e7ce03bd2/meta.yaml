@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-ae0ba34a853a479b89cb286e7ce03bd2/artifacts
+creation_timestamp: 1767012123542
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767012129038
+model_id: m-ae0ba34a853a479b89cb286e7ce03bd2
+model_type: null
+name: SVM_model
+source_run_id: f88fdf41b7f5432d8e8a50f8073305a6
+status: 2
+status_message: null

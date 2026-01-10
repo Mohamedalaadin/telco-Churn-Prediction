@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/1aaa2cdb78fa417197bc0942feda095b/artifacts
+end_time: 1767012321143
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: 1aaa2cdb78fa417197bc0942feda095b
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767012295739
+status: 3
+tags: []
+user_id: Mohamed Alaadin

@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-4230cce914c54e2ebad69fa1b919c070/artifacts
+creation_timestamp: 1767012946591
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767012951529
+model_id: m-4230cce914c54e2ebad69fa1b919c070
+model_type: null
+name: AdaBoost_model
+source_run_id: 4622065c52c749feaf1ca8a7c3f7300c
+status: 2
+status_message: null

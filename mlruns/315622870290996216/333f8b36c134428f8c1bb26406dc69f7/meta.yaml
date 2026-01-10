@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/333f8b36c134428f8c1bb26406dc69f7/artifacts
+end_time: 1760214495213
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: 333f8b36c134428f8c1bb26406dc69f7
+run_name: KNN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760214478615
+status: 3
+tags: []
+user_id: Mohamed Alaadin

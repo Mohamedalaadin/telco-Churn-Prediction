@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-2fc4a5672dee444395177421d76ef7a2/artifacts
+creation_timestamp: 1758545106887
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1758545113707
+model_id: m-2fc4a5672dee444395177421d76ef7a2
+model_type: null
+name: GradientBoosting_model
+source_run_id: 47f68bc7e63f4fe2809bf31e7ce3a6bf
+status: 2
+status_message: null

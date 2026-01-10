@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-08484eff5719401abaf4735ded9d6841/artifacts
+creation_timestamp: 1767011845599
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767011849673
+model_id: m-08484eff5719401abaf4735ded9d6841
+model_type: null
+name: DecisionTree_model
+source_run_id: 8a3c7b5a4e974f0197a5ee122054bdf3
+status: 2
+status_message: null

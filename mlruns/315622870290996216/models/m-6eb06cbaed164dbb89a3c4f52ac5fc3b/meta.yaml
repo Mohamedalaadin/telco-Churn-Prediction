@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-6eb06cbaed164dbb89a3c4f52ac5fc3b/artifacts
+creation_timestamp: 1767011833621
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767011838128
+model_id: m-6eb06cbaed164dbb89a3c4f52ac5fc3b
+model_type: null
+name: KNN_model
+source_run_id: 3356fe6fdd7d412296eadc5ea198bf0b
+status: 2
+status_message: null

@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-ddcafdadedf44f0195a5fce655175e43/artifacts
+creation_timestamp: 1767012003800
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767012008624
+model_id: m-ddcafdadedf44f0195a5fce655175e43
+model_type: null
+name: XGBoost_model
+source_run_id: 80353ff3782e45f786088843ee59e9a8
+status: 2
+status_message: null

@@ -1,0 +1,22 @@
+artifact_path: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-04f8200ceb6b435c8d1c4a614216e17b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-04f8200ceb6b435c8d1c4a614216e17b
+model_size_bytes: 4229825
+model_uuid: m-04f8200ceb6b435c8d1c4a614216e17b
+prompts: null
+run_id: 177b32dcfcf045979a3587d76523ce3a
+utc_time_created: '2026-01-05 21:36:52.579449'

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/b9abf0b47ce849ae92f746f278945f39/artifacts
+end_time: 1767006276868
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: b9abf0b47ce849ae92f746f278945f39
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767006238744
+status: 3
+tags: []
+user_id: Mohamed Alaadin

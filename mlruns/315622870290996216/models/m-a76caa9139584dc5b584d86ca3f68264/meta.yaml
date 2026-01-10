@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-a76caa9139584dc5b584d86ca3f68264/artifacts
+creation_timestamp: 1760214529779
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1760214536327
+model_id: m-a76caa9139584dc5b584d86ca3f68264
+model_type: null
+name: RandomForest_model
+source_run_id: c8c2196f89a64b44a14bf607478d718f
+status: 2
+status_message: null

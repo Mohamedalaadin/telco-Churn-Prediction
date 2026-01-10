@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-3fc1ddb5f46a4219b3632dfb77463281/artifacts
+creation_timestamp: 1767561563177
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767561575971
+model_id: m-3fc1ddb5f46a4219b3632dfb77463281
+model_type: null
+name: CatBoost_model
+source_run_id: 1b36cdab500f413287729f940afd254a
+status: 2
+status_message: null

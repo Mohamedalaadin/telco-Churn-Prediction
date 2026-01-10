@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/c8c2196f89a64b44a14bf607478d718f/artifacts
+end_time: 1760214536401
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: c8c2196f89a64b44a14bf607478d718f
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760214509181
+status: 3
+tags: []
+user_id: Mohamed Alaadin

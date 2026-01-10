@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/ec4bd6ab9efc47969dc7d1af8a002e6c/artifacts
+end_time: 1767016922407
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: ec4bd6ab9efc47969dc7d1af8a002e6c
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767016857834
+status: 3
+tags: []
+user_id: Mohamed Alaadin

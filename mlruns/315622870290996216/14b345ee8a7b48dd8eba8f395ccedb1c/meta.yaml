@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/14b345ee8a7b48dd8eba8f395ccedb1c/artifacts
+end_time: 1767649421041
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: 14b345ee8a7b48dd8eba8f395ccedb1c
+run_name: evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767649420995
+status: 3
+tags: []
+user_id: Mohamed Alaadin

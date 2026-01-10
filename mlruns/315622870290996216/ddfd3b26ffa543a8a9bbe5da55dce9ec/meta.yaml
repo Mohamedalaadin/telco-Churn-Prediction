@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/ddfd3b26ffa543a8a9bbe5da55dce9ec/artifacts
+end_time: 1758711857655
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: ddfd3b26ffa543a8a9bbe5da55dce9ec
+run_name: DecisionTree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758711845478
+status: 3
+tags: []
+user_id: Mohamed Alaadin

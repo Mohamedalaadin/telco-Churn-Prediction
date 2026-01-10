@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-7ebfd0d218a949d2ae9251d9559f2bb9/artifacts
+creation_timestamp: 1767011672082
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767011676538
+model_id: m-7ebfd0d218a949d2ae9251d9559f2bb9
+model_type: null
+name: LightGBM_model
+source_run_id: 71d9c458a8a44bc082efb79f43383ed4
+status: 2
+status_message: null

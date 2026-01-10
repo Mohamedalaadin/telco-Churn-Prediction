@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/997dd90af7b74c7b83c592e5797e5619/artifacts
+end_time: 1760214565040
+entry_point_name: ''
+experiment_id: '315622870290996216'
+lifecycle_stage: active
+run_id: 997dd90af7b74c7b83c592e5797e5619
+run_name: AdaBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760214536447
+status: 3
+tags: []
+user_id: Mohamed Alaadin

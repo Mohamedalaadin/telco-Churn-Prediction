@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Pojects/VS%20code%20Projects/Telco-Custmer_Churn/mlruns/315622870290996216/models/m-17cfd41ac5ec4358a0f3c07db5fa4408/artifacts
+creation_timestamp: 1767011447465
+experiment_id: '315622870290996216'
+last_updated_timestamp: 1767011456643
+model_id: m-17cfd41ac5ec4358a0f3c07db5fa4408
+model_type: null
+name: LogisticRegression_model
+source_run_id: e555ea54281f42f1b52ff71e00c50f8b
+status: 2
+status_message: null
